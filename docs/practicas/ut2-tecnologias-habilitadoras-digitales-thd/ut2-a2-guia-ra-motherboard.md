@@ -1,5 +1,7 @@
 # UT2-A2 - Realidad Aumentada para la identificación de componentes de hardware
 
+<a class="md-button md-button--primary" href="ut2-a2-guia-ra-motherboard.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
